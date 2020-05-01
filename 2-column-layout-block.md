@@ -1,6 +1,5 @@
-Test page to see if this would be suitable to document code and keep shareable code snippets.
+_Test page to see if this would be suitable to document code and keep shareable code snippets._
 
-# 2 column layout block
 Each column is 47% of parent container width.
 Each column contains another block, each with: 
 - image block column width
