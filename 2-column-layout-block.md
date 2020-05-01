@@ -28,9 +28,7 @@ reset-height{height:auto !important; line-height:auto !important;font-size:inher
 _Copy and paste into appropriate location_
 
 ```html
-
-
-<div class="editor_block_added">
+<div class="ebad">
   <table width="100" border="0" cellspacing="0" cellpadding="0">
     <tr>
       <td height="10" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-size:10px; line-height:10px;">
@@ -53,8 +51,8 @@ _Copy and paste into appropriate location_
             <tbody>
               <tr>
                 <td align="center" valign="top">
-                  <div class="editor_block_area">
-                    <div class="editor_block_added">
+                  <div class="ebar">
+                    <div class="ebad">
                       <table width="100" border="0" cellspacing="0" cellpadding="0" style="background-color:#7F1F7D;opacity:0;">
                         <tr>
                           <td height="10" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-size:10px; line-height:10px;" bgcolor="#FFFFFF">
@@ -93,17 +91,16 @@ _Copy and paste into appropriate location_
                                     <table width="95%" border="0" cellspacing="0" cellpadding="0">
                                       <tr>
                                         <td align="left" valign="top" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-family:Arial, Helvetica, sans-serif; font-weight:normal; font-size:14px; color:#FFFFFF; line-height:normal;">
-                                          <div class="editor_edit editor_text" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-family:Arial, Helvetica, sans-serif; font-weight:normal; font-size:14px; color:#FFFFFF; line-height:normal;"><b>News
-                                            from Network Rail's regions</b>
+                                          <div class="editor_edit editor_text" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-family:Arial, Helvetica, sans-serif; font-weight:normal; font-size:14px; color:#FFFFFF; line-height:normal;"><b>More information</b>
                                           </div>
                                         </td>
                                       </tr>
                                     </table>
                                   </td>
                                   <td width="70" align="left" valign="top" class="small-image">
-                                    <div class="editor_block_area editor_block_area_image">
-                                      <div class="editor_block_added">
-                                        <div class="editor_image editor_edit"><img style="display:block" src="https://system5.newzapp.co.uk/servershare/43899/nz-templates/bespoke/images/MyConnect/button-READ.png" hspace="0" vspace="0" border="0" alt="READ." data-widget="image"></div>
+                                    <div class="ebar ebar_image">
+                                      <div class="ebad">
+                                        <div class="editor_image editor_edit"><img style="display:block" src="images/button-READ.png" hspace="0" vspace="0" border="0" alt="READ." data-widget="image"></div>
                                       </div>
                                     </div>
                                   </td>
@@ -140,8 +137,8 @@ _Copy and paste into appropriate location_
             <tbody>
               <tr>
                 <td align="center" valign="top">
-                  <div class="editor_block_area">
-                    <div class="editor_block_added">
+                  <div class="ebar">
+                    <div class="ebad">
                       <table width="100" border="0" cellspacing="0" cellpadding="0" style="background-color:#7F1F7D;opacity:0;">
                         <tr>
                           <td height="10" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-size:10px; line-height:10px;" bgcolor="#FFFFFF">
@@ -180,17 +177,16 @@ _Copy and paste into appropriate location_
                                     <table width="95%" border="0" cellspacing="0" cellpadding="0">
                                       <tr>
                                         <td align="left" valign="top" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-family:Arial, Helvetica, sans-serif; font-weight:normal; font-size:14px; color:#FFFFFF; line-height:normal;">
-                                          <div class="editor_edit editor_text" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-family:Arial, Helvetica, sans-serif; font-weight:normal; font-size:14px; color:#FFFFFF; line-height:normal;"><b>News
-                                            from Network Rail's functions</b>
+                                          <div class="editor_edit editor_text" style=" -webkit-text-size-adjust:none; -ms-text-size-adjust:none; font-family:Arial, Helvetica, sans-serif; font-weight:normal; font-size:14px; color:#FFFFFF; line-height:normal;"><b>More information</b>
                                           </div>
                                         </td>
                                       </tr>
                                     </table>
                                   </td>
                                   <td width="70" align="left" valign="top" class="small-image">
-                                    <div class="editor_block_area editor_block_area_image">
-                                      <div class="editor_block_added">
-                                        <div class="editor_image editor_edit"><img style="display:block" src="https://system5.newzapp.co.uk/servershare/43899/nz-templates/bespoke/images/MyConnect/button-READ.png" hspace="0" vspace="0" border="0" alt="READ." data-widget="image"></div>
+                                    <div class="ebar ebar_image">
+                                      <div class="ebad">
+                                        <div class="editor_image editor_edit"><img style="display:block" src="images/button-READ.png" hspace="0" vspace="0" border="0" alt="READ." data-widget="image"></div>
                                       </div>
                                     </div>
                                   </td>
